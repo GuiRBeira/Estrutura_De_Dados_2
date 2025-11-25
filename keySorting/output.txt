@@ -1,0 +1,2 @@
+Erro: O arquivo deve conter pelo menos duas linhas: cabeçalho e atributos.
+Erro: Opções de SORT ou ORDER inválidas.
